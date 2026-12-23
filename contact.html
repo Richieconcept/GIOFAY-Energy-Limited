@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact | GIOFAY Energy Limited</title>
+  <meta name="claude:search" content="Contact page of the GIOFAY Energy Limited website. It gives the phone numbers, email and office address in Ekpan, Warri and has an enquiry form for describing a job. Green, red and white company page.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Call, email or visit GIOFAY Energy Limited on the NPA Expressway, opposite Chevron, Ekpan, Warri.">
+  <meta name="theme-color" content="#006634">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | GIOFAY Energy Limited">
+  <meta property="og:description" content="Call, email or visit GIOFAY Energy Limited on the NPA Expressway, opposite Chevron, Ekpan, Warri.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/archivo.woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="GIOFAY Energy Limited, home">
+      <img src="img/logo.svg" width="484" height="104" alt="GIOFAY Energy Limited">
+    </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="main-menu" aria-label="Main menu">
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li class="has-sub">
+          <a href="services.html">Services</a>
+          <button class="caret" type="button" aria-expanded="false" aria-controls="services-menu" aria-label="Show services">
+            <svg viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M1 1.5L7 7.5L13 1.5"/></svg>
+          </button>
+          <ul class="sub" id="services-menu">
+            <li><a href="services.html#pipelines">Pipeline construction</a></li>
+            <li><a href="services.html#fabrication">Mechanical fabrication</a></li>
+            <li><a href="services.html#maintenance">Facility maintenance</a></li>
+            <li><a href="services.html#contracting">General contracting</a></li>
+          </ul>
+        </li>
+        <li><a href="safety.html">Safety and quality</a></li>
+        <li><a class="btn btn-red" href="contact.html" aria-current="page">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<svg class="defs" aria-hidden="true">
+  <clipPath id="flow" clipPathUnits="objectBoundingBox"><path d="M.2 0C.34 .16 .3 .27 .16 .42S-.05 .74 .13 1H1V0Z"/></clipPath>
+  <clipPath id="flow-top" clipPathUnits="objectBoundingBox"><path d="M0 .13C.2 .26 .38 .2 .55 .1S.86 -.03 1 .07V1H0Z"/></clipPath>
+</svg>
+<main id="main">
+<section class="hero page">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>Tell us about your job</h1>
+      <p class="lead">Where it is, what needs doing and when. We will come back to you to agree the scope.</p>
+    </div>
+  </div>
+  <div class="curve">
+    <div class="shot"><img src="img/tank.jpg" alt="Process vessel, valves and pumps" style="object-position: 45% 60%"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap contact">
+    <div class="ways">
+      <div>
+        <h3>Phone</h3>
+        <a href="tel:+2348167624523">08167624523</a><br>
+        <a href="tel:+2348088880940">08088880940</a>
+      </div>
+      <div>
+        <h3>Email</h3>
+        <a href="mailto:giofayenergy@gmail.com">giofayenergy@gmail.com</a>
+      </div>
+      <div>
+        <h3>Office</h3>
+        <address>Km 5, NPA Expressway, Opposite Chevron, Ekpan - Warri, Delta State, Nigeria.</address>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=NPA+Expressway+Ekpan+Warri+Delta+State+Nigeria" target="_blank" rel="noopener">Find the area on Google Maps</a>
+      </div>
+      <div>
+        <h3>What helps us reply faster</h3>
+        <ul class="ticks">
+          <li><span>The site location and how to reach it</span></li>
+          <li><span>Drawings or a scope of work, if you have them</span></li>
+          <li><span>Your start date and any shutdown window</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <form class="form" id="enquiry" action="contact.php" method="post" novalidate>
+      <h2 class="full">Send an enquiry</h2>
+      <div>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" maxlength="100" aria-describedby="name-error" required>
+        <p class="err" id="name-error"></p>
+      </div>
+      <div>
+        <label for="company">Company (optional)</label>
+        <input id="company" name="company" type="text" autocomplete="organization" maxlength="120">
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="160" aria-describedby="email-error" required>
+        <p class="err" id="email-error"></p>
+      </div>
+      <div>
+        <label for="phone">Phone (optional)</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30" aria-describedby="phone-error">
+        <p class="err" id="phone-error"></p>
+      </div>
+      <div class="full">
+        <label for="service">What do you need?</label>
+        <select id="service" name="service">
+          <option>Pipeline construction and installation</option>
+          <option>Mechanical fabrication and installation</option>
+          <option>Facility maintenance</option>
+          <option>General contracting</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="full">
+        <label for="message">About the job</label>
+        <textarea id="message" name="message" maxlength="4000" aria-describedby="message-error" required></textarea>
+        <p class="err" id="message-error"></p>
+      </div>
+      <div class="trap" aria-hidden="true">
+        <label for="website">Leave this empty</label>
+        <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="full">
+        <button class="btn btn-red" type="submit">Send message</button>
+      </div>
+      <div class="note full" id="form-note" role="status" tabindex="-1" hidden></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <img src="img/logo-white.svg" width="484" height="104" alt="GIOFAY Energy Limited">
+      <p>Pipelines, fabrication, maintenance and contracting for the energy industry.</p>
+    </div>
+    <div>
+      <h2>Pages</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="safety.html">Safety and quality</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <ul>
+        <li><a href="services.html#pipelines">Pipeline construction</a></li>
+        <li><a href="services.html#fabrication">Mechanical fabrication</a></li>
+        <li><a href="services.html#maintenance">Facility maintenance</a></li>
+        <li><a href="services.html#contracting">General contracting</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Office</h2>
+      <address>Km 5, NPA Expressway, Opposite Chevron, Ekpan - Warri, Delta State, Nigeria</address>
+      <a href="tel:+2348167624523">08167624523</a><br>
+      <a href="tel:+2348088880940">08088880940</a><br>
+      <a href="mailto:giofayenergy@gmail.com">giofayenergy@gmail.com</a>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <span>&copy; <span id="year">2026</span> GIOFAY Energy Limited</span>
+    <span>Registered in Nigeria, RC 8393179</span>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
